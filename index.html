@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MiniProject Ivan Noor Azhar</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="font-sans bg-gray-50 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-white shadow p-4">
+    <div class="flex items-center">
+      <!-- Logo kiri -->
+      <div class="logo rounded-full h-12 w-12 border"></div>
+  
+      <!-- Spacer agar menu ke kanan -->
+      <div class="flex-1"></div>
+  
+      <!-- Menu kanan -->
+      <nav class="flex gap-3">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#our-profile">Our Profile</a>
+        <a class="nav-link" href="#portfolio">Portfolio</a>
+        <a class="nav-link" href="#message-us">Message Us</a>
+      </nav>
+    </div>
+  </header>
+  
+
+  <!-- Home -->
+  <section id="home" class="p-8">
+    <h1 class="text-3xl font-bold mb-2">Welcome <span id="welcome-speech"></span> to NovaTech Solutions</h1>
+    <p class="mb-6 text-lg">We are a forward-thinking tech company focused on innovative digital solutions to empower businesses worldwide.</p>
+    <div class="banner-img h-[400px] rounded-xl shadow"></div>
+    <div class="mt-6 bg-white p-4 rounded shadow">
+      <h2 class="text-xl font-semibold mb-2">Our Vision & Mission</h2>
+      <ul class="list-disc pl-6 text-gray-700">
+        <li><strong>Vision:</strong> To become a global leader in digital transformation solutions.</li>
+        <li><strong>Mission:</strong> Delivering scalable, secure, and impactful tech solutions that drive success.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Our Profile -->
+  <section id="our-profile" class="p-8 bg-white shadow-inner">
+    <h1 class="text-2xl font-bold mb-4">Our Profile</h1>
+    <p class="text-lg">NovaTech Solutions is a technology firm specializing in software development, cloud infrastructure, and smart IoT systems. Founded in 2020, we have worked with clients across fintech, health, education, and smart city industries.</p>
+    <p class="mt-4">Our multidisciplinary team of engineers, designers, and strategists are passionate about solving complex problems with elegant digital solutions.</p>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="p-8">
+    <h1 class="text-2xl font-bold mb-4">Portfolio</h1>
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="bg-white p-4 rounded shadow">
+        <h2 class="font-semibold text-lg">Smart Water Monitoring System</h2>
+        <p>Built an end-to-end IoT-based water usage tracker integrated with real-time analytics dashboard.</p>
+      </div>
+      <div class="bg-white p-4 rounded shadow">
+        <h2 class="font-semibold text-lg">AI-Based Health Screening App</h2>
+        <p>Mobile app powered by machine learning to provide early health risk detection and recommendations.</p>
+      </div>
+      <div class="bg-white p-4 rounded shadow">
+        <h2 class="font-semibold text-lg">EduCloud Platform</h2>
+        <p>A scalable e-learning platform used by over 50,000 students across Southeast Asia.</p>
+      </div>
+      <div class="bg-white p-4 rounded shadow">
+        <h2 class="font-semibold text-lg">Smart Traffic System</h2>
+        <p>Implemented a LoRa-based traffic monitoring system to optimize urban mobility in smart cities.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Message Us -->
+  <section id="message-us" class="p-8 bg-white shadow-inner">
+    <h1 class="text-2xl font-bold mb-4">Message Us</h1>
+    <p class="mb-4 text-lg">We'd love to hear from you! Fill out the form below and we'll be in touch soon.</p>
+    <div class="flex flex-col md:flex-row gap-4">
+      <form class="flex-1 bg-gray-100 p-4 rounded shadow space-y-4">
+        <div>
+          <label for="name-input">Name:</label>
+          <input class="input" type="text" id="name-input" name="name">
+        </div>
+        <div>
+          <label for="email-input">Email:</label>
+          <input class="input" type="email" id="email-input" name="email">
+        </div>
+        <div>
+          <label for="phone-input">Phone:</label>
+          <input class="input" type="tel" id="phone-input" name="phone">
+        </div>
+        <div>
+          <label for="message-input">Message:</label>
+          <textarea class="input" id="message-input" name="message"></textarea>
+        </div>
+        <button class="bg-blue-600 text-white px-4 py-2 rounded" type="button" onclick="validateForm();">Send Message</button>
+      </form>
+
+      <aside class="flex-1 bg-blue-100 p-4 rounded text-center flex items-center justify-center">
+        <p id="result-form" class="text-lg font-semibold text-blue-900"></p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center p-4 mt-8 bg-gray-200">
+    <p>&copy; 2025 Ivan. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>

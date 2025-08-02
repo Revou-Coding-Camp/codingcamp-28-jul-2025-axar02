@@ -1,0 +1,24 @@
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo {
+    background-image: url(https://picsum.photos/seed/logo/200);
+    background-size: cover;
+    background-position: center;
+  }
+  
+  .banner-img {
+    background-image: url(https://picsum.photos/seed/banner/1000/400);
+    background-size: cover;
+    background-position: center;
+  }
+  
+  aside {
+    align-content: center;
+    justify-items: center;
+  }
+  
+  
